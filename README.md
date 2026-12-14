@@ -204,8 +204,8 @@ curl -sI https://jichangm.homes/
 curl -sI https://jichangm.homes/robots.txt
 curl -sI https://jichangm.homes/sitemap.xml
 
-# 2. 确认全站公网可访问后，如需使用 IndexNow 推送最新 URL（需配置 INDEXNOW_KEY）
-node scripts/indexnow.mjs --live
+# 2. 确认全站公网可访问后，如需使用 IndexNow 推送最新 URL（需配置与公网托管一致的 INDEXNOW_KEY）
+INDEXNOW_KEY=<your-key> node scripts/indexnow.mjs --submit
 ```
 
 ---
