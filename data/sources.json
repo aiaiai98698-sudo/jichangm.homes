@@ -1,0 +1,65 @@
+[
+  {
+    "sourceId": "src-brands-v22",
+    "title": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "date": "2026-12-09",
+    "sourceType": "用户提供品牌增强资料库",
+    "scope": "34家机场品牌、231条含价格记录、816关键词、204问答"
+  },
+  {
+    "sourceId": "src-gsy-spec",
+    "title": "主推光速云品牌信息.txt",
+    "date": "2026-12-09",
+    "sourceType": "用户提供主推品牌专项资料",
+    "scope": "光速云4档专项细节、折扣边界、AMM优惠码"
+  },
+  {
+    "sourceId": "src-clients-v20",
+    "title": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "date": "2026-12-09",
+    "sourceType": "客户端与内核知识库",
+    "scope": "28份跨平台客户端档案、内核与协议边界"
+  },
+  {
+    "sourceId": "src-ai-v10",
+    "title": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "date": "2026-12-09",
+    "sourceType": "通用AI工具知识库",
+    "scope": "45份AI工具与使用条件档案"
+  },
+  {
+    "sourceId": "src-res-v10",
+    "title": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "date": "2026-12-09",
+    "sourceType": "免费资源知识库",
+    "scope": "48份免费网络、SEO、开发与AI资源"
+  },
+  {
+    "sourceId": "src-sd-v10",
+    "title": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+    "date": "2026-12-11",
+    "sourceType": "AI短剧与AI漫剧知识库",
+    "scope": "40份短剧制作工具、9步流程与权利清单"
+  },
+  {
+    "sourceId": "src-speedtest-20260811",
+    "title": "16个机场节点测速实测资料包_V2 (2026-08-11)",
+    "date": "2026-08-11",
+    "sourceType": "用户提供原始测速截图",
+    "scope": "16张标准化 1122x1402 PNG 测速快照"
+  },
+  {
+    "sourceId": "src-gsy-shots-20260819",
+    "title": "光速云三网测速与流媒体解锁截图组 (2026-08-19)",
+    "date": "2026-08-19",
+    "sourceType": "用户提供专项实测截图",
+    "scope": "5张 JPG 测试截图（电信/移动/联通/VLESS）"
+  },
+  {
+    "sourceId": "src-unlisted-shots-202607",
+    "title": "未入manifest补充实测截图 (2026-07)",
+    "date": "2026-07-19",
+    "sourceType": "用户提供补充截图（待批次复核）",
+    "scope": "微风网络1张、无忧链接2张"
+  }
+]

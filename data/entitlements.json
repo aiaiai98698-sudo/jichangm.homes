@@ -1,0 +1,2178 @@
+[
+  {
+    "brandId": "brand-guangsuyun",
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "displayOrder": 1,
+    "tierLabelZh": "第一主推",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 99,
+    "oneTimeEntryPrice": 147,
+    "planCount": 7,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "仅 680元/月定制套餐含独享原生IP",
+        "status": "有条件支持",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL、IPLC",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS、AnyTLS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "官方资料+2026-08-19 专项解锁图支持（ChatGPT/Gemini 视节点而定）",
+        "status": "实测截图支持",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 6 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-twilight",
+    "slug": "twilight",
+    "name": "暮光加速",
+    "displayOrder": 2,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 109,
+    "oneTimeEntryPrice": 219,
+    "planCount": 9,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "部分资料提及独享特性",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "BGP",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-flycat",
+    "slug": "flycat",
+    "name": "飞猫云",
+    "displayOrder": 3,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 84,
+    "oneTimeEntryPrice": 680,
+    "planCount": 7,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-breezenet",
+    "slug": "breezenet",
+    "name": "微风网络",
+    "displayOrder": 4,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 27,
+    "annualEntryPrice": 137,
+    "oneTimeEntryPrice": 200,
+    "planCount": 6,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-dalaoyun",
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "displayOrder": 5,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "displayOrder": 6,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 96,
+    "oneTimeEntryPrice": 100,
+    "planCount": 9,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-jilianyun",
+    "slug": "jilianyun",
+    "name": "极连云",
+    "displayOrder": 7,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-speedworld",
+    "slug": "speedworld",
+    "name": "速界",
+    "displayOrder": 8,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-invisible",
+    "slug": "invisible",
+    "name": "隐形人",
+    "displayOrder": 9,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 24,
+    "annualEntryPrice": 109,
+    "oneTimeEntryPrice": 229,
+    "planCount": 9,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC、直连线路",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "displayOrder": 10,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 96,
+    "oneTimeEntryPrice": null,
+    "planCount": 5,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-weitu",
+    "slug": "weitu",
+    "name": "唯兔云",
+    "displayOrder": 11,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 14.9,
+    "annualEntryPrice": 79.9,
+    "oneTimeEntryPrice": 100,
+    "planCount": 10,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "Trojan",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "displayOrder": 12,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-kuaili",
+    "slug": "kuaili",
+    "name": "快狸",
+    "displayOrder": 13,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 15,
+    "annualEntryPrice": 120,
+    "oneTimeEntryPrice": null,
+    "planCount": 6,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "快狸第三方订阅仅限一次性档位"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-ermaoyun",
+    "slug": "ermaoyun",
+    "name": "二猫云",
+    "displayOrder": 14,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 89,
+    "oneTimeEntryPrice": 99,
+    "planCount": 6,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-roxi",
+    "slug": "roxi",
+    "name": "Roxi",
+    "displayOrder": 15,
+    "tierLabelZh": "重点商业推荐",
+    "isHistorical": false,
+    "monthlyEntryPrice": 18.75,
+    "annualEntryPrice": 180,
+    "oneTimeEntryPrice": null,
+    "planCount": 6,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、季付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "部分资料提及独享特性",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "原文提及部分规则，购买前需复核服务条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "slug": "xiaoming-cloud",
+    "name": "小明 Cloud",
+    "displayOrder": 16,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 5,
+    "annualEntryPrice": 20,
+    "oneTimeEntryPrice": null,
+    "planCount": 5,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "含全年总流量档（非每月重置）",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-worryfree",
+    "slug": "worryfree",
+    "name": "无忧链接",
+    "displayOrder": 17,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 19,
+    "annualEntryPrice": 79,
+    "oneTimeEntryPrice": 108,
+    "planCount": 7,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "直连线路",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "2026-07-18 截图含解锁样本及香港HKG-01送中样本",
+        "status": "实测截图支持",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 2 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "displayOrder": 18,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 96,
+    "oneTimeEntryPrice": 100,
+    "planCount": 26,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费、季付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-yuzoucloud",
+    "slug": "yuzoucloud",
+    "name": "宇宙云",
+    "displayOrder": 19,
+    "tierLabelZh": "历史档案收录",
+    "isHistorical": true,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "历史资料",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "历史资料",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "历史资料",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-civetnet",
+    "slug": "civetnet",
+    "name": "灵猫网络",
+    "displayOrder": 20,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 85,
+    "oneTimeEntryPrice": null,
+    "planCount": 6,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、季付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-yifanyun",
+    "slug": "yifanyun",
+    "name": "一翻云",
+    "displayOrder": 21,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 98,
+    "oneTimeEntryPrice": 100,
+    "planCount": 8,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS、Shadowsocks、Hysteria 2",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-sogoyun",
+    "slug": "sogoyun",
+    "name": "SOGO云",
+    "displayOrder": 22,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 25,
+    "annualEntryPrice": 98,
+    "oneTimeEntryPrice": 120,
+    "planCount": 9,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL、BGP",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-kexinyun",
+    "slug": "kexinyun",
+    "name": "可信云",
+    "displayOrder": 23,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "资料列明支持 Clash / Shadowrocket 等订阅",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-flashleap",
+    "slug": "flashleap",
+    "name": "闪跃",
+    "displayOrder": 24,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 24,
+    "annualEntryPrice": 96,
+    "oneTimeEntryPrice": null,
+    "planCount": 5,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS、Trojan",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-globalcloud",
+    "slug": "globalcloud",
+    "name": "全球云",
+    "displayOrder": 25,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 99,
+    "oneTimeEntryPrice": 100,
+    "planCount": 9,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、年付、一次性付费",
+        "status": "可靠资料支持",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "部分资料提及独享特性",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL、IPLC、BGP、中转线路",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "Trojan、Shadowsocks",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "已归档 1 份实测/解锁截图",
+        "status": "实测截图支持",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "displayOrder": 26,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "displayOrder": 27,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-liulianyun",
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "displayOrder": 28,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-shenxing",
+    "slug": "shenxing",
+    "name": "神行加速",
+    "displayOrder": 29,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "displayOrder": 30,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "有条件支持",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "displayOrder": 31,
+    "tierLabelZh": "普通收录",
+    "isHistorical": false,
+    "monthlyEntryPrice": null,
+    "annualEntryPrice": null,
+    "oneTimeEntryPrice": null,
+    "planCount": 0,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "资料不足",
+        "status": "资料不足",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "可靠资料支持",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "有条件支持",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "可靠资料支持",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS",
+        "status": "可靠资料支持",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "以自研/专属客户端为主，第三方支持受限",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "原文提及解锁能力，未经本站独立复测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-lingdongcloud",
+    "slug": "lingdongcloud",
+    "name": "灵动云",
+    "displayOrder": 32,
+    "tierLabelZh": "历史档案收录",
+    "isHistorical": true,
+    "monthlyEntryPrice": 20,
+    "annualEntryPrice": 99,
+    "oneTimeEntryPrice": 199,
+    "planCount": 29,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、季付、年付、一次性付费",
+        "status": "历史资料",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "历史资料",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "部分或特定档位宣称不限设备",
+        "status": "历史资料",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "历史资料",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "VLESS、Trojan",
+        "status": "历史资料",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-wavenet",
+    "slug": "wavenet",
+    "name": "浪网",
+    "displayOrder": 33,
+    "tierLabelZh": "历史档案收录",
+    "isHistorical": true,
+    "monthlyEntryPrice": 30,
+    "annualEntryPrice": 119,
+    "oneTimeEntryPrice": 239,
+    "planCount": 29,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、季付、年付、一次性付费",
+        "status": "历史资料",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "月度周期重置与一次性总量并存",
+        "status": "历史资料",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "存在明确设备数或客户端限制",
+        "status": "历史资料",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IEPL",
+        "status": "历史资料",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "原文提及部分规则，购买前需复核服务条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  },
+  {
+    "brandId": "brand-edgenova",
+    "slug": "edgenova",
+    "name": "边缘节点",
+    "displayOrder": 34,
+    "tierLabelZh": "历史档案收录",
+    "isHistorical": true,
+    "monthlyEntryPrice": 15,
+    "annualEntryPrice": 108,
+    "oneTimeEntryPrice": null,
+    "planCount": 18,
+    "dimensions": {
+      "paymentCycles": {
+        "value": "月付、季付、年付",
+        "status": "历史资料",
+        "scope": "对应原文已记录套餐"
+      },
+      "trafficResetRule": {
+        "value": "以具体档位周期为准",
+        "status": "历史资料",
+        "scope": "按具体套餐绑定，不跨档推断"
+      },
+      "deviceLimit": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "仅适用原文已说明档位，不限设备≠无限带宽"
+      },
+      "dedicatedIp": {
+        "value": "资料未记录普通套餐含独享IP",
+        "status": "资料不足",
+        "scope": "严禁将定制套餐独享IP外推至普通档位"
+      },
+      "routeArchitecture": {
+        "value": "IPLC、直连线路",
+        "status": "历史资料",
+        "scope": "来自服务商/用户提供资料，非物理拓扑测绘"
+      },
+      "protocolSupport": {
+        "value": "资料未明确说明",
+        "status": "资料不足",
+        "scope": "同协议名称不等于全第三方客户端已验证兼容"
+      },
+      "thirdPartyClients": {
+        "value": "具体订阅格式兼容待核实",
+        "status": "资料不足",
+        "scope": "需核对具体套餐订阅格式"
+      },
+      "aiAndStreaming": {
+        "value": "未执行独立解锁实测",
+        "status": "未测试",
+        "scope": "未测试绝不标记为失败或不支持，视实时节点与平台风控而变"
+      },
+      "speedEvidence": {
+        "value": "暂无原始实测截图",
+        "status": "历史资料",
+        "scope": "单次测试快照，不构成跨品牌长期稳定性排名"
+      },
+      "refundAndRenewal": {
+        "value": "资料未完整记录退款与续费条款",
+        "status": "资料不足",
+        "scope": "以服务商实际结算页面条款为准"
+      }
+    }
+  }
+]

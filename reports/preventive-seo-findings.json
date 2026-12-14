@@ -1,0 +1,34 @@
+[
+  {
+    "issueId": "V2-001",
+    "severity": "P2",
+    "checkId": "C5-02",
+    "scope": "全站 54 个三级/深层页面 BreadcrumbList JSON-LD 中间节点",
+    "url": "https://jichangm.homes/ai/short-drama/cost/; https://jichangm.homes/matrix/plans/ 等 54 页",
+    "file": "docs/.vitepress/config.ts",
+    "selector": "script[type=\"application/ld+json\"] -> BreadcrumbList",
+    "expected": "JSON-LD BreadcrumbList 各层级 itemListElement.name 与页面可见面包屑中文名称一致。",
+    "actual": "修复前检测到 57 处中间层级（如 brands, matrix, portfolio, clients, network, ai, short-drama, pricing）为英文 slug。",
+    "evidencePath": "reports/Preventive_SEO_Audit_Report.md",
+    "status": "FIXED_AND_VERIFIED",
+    "recommendedFix": "在 docs/.vitepress/config.ts 中增加 SEGMENT_LABELS 中文栏目映射表并应用至 BreadcrumbList。",
+    "retest": "2026-12-14 已授权修复并重新构建，npm run audit:seo 与 V2.0 重审均实测 englishBreadcrumbs=0，PASS。",
+    "rollback": "移除 SEGMENT_LABELS 查找即可恢复。"
+  },
+  {
+    "issueId": "V2-002",
+    "severity": "P2",
+    "checkId": "C4-04",
+    "scope": "34 家外部品牌域名在售状态、优惠码 AMM/leon 及 4 张未闭环实测截图复核",
+    "url": "https://jichangm.homes/brands/；https://jichangm.homes/evidence/；https://jichangm.homes/offers/",
+    "file": "data/brands.json; data/evidence.json",
+    "selector": "reviewStatus / affiliateStatus",
+    "expected": "正式上线商业推广前，对 34 家登记入口完成外网可达性核验，并核实可信云原始日期及 3 张未入 manifest 2026-07 截图批次归属。",
+    "actual": "截至本次审计，所有外网核验项均已如实标注「原文候选入口待独立核验」「待人工复核」「待补充批次复核」，待正式对外导流前人工核对。",
+    "evidencePath": "reports/Preventive_SEO_Audit_Report.md",
+    "status": "WARN",
+    "recommendedFix": "按 HANDOFF.md 第 3 节待核实清单逐一访问核验，确认无误后在 data/evidence.json 与 data/brands.json 中更新 checkedAt 与核验状态并重新构建。",
+    "retest": "待生产部署与外网人工核验后更新。",
+    "rollback": "保持现有保守标注直至核验完成。"
+  }
+]

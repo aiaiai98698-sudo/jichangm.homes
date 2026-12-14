@@ -1,0 +1,31 @@
+{
+  "project": "机场盟 (jichangm.homes)",
+  "auditSpecVersion": "高级预防性 SEO / GEO / AEO 全站审计 V2.0 (2026-12-10)",
+  "auditDate": "2026-12-14",
+  "mode": "严格只读审计（未改动任何源码、配置或构建产物）",
+  "baseline": {
+    "htmlFilesCount": 87,
+    "sitemapUrlCount": 85,
+    "brandsCount": 34,
+    "plansCount": 231,
+    "evidenceCount": 24,
+    "entitiesCount": 276,
+    "relationsCount": 216
+  },
+  "coveragePct": 90.5,
+  "provisionalHealthScore": 98.3,
+  "checksSummary": {
+    "PASS": 20,
+    "WARN": 1,
+    "FAIL": 0,
+    "BLOCKED": 4,
+    "NOT_RUN": 0,
+    "NA": 1
+  },
+  "blockedScopes": [
+    "生产 HTTPS/DNS/CDN/WAF 实测（未授权部署上线）",
+    "外部 AI 平台收录与引用验证（无官方平台查询）",
+    "真实用户现场 CrUX / GSC / Bing Webmaster 指数数据（未授权接入）",
+    "线上 Apache / Cloudflare Pages 运行态实测"
+  ]
+}

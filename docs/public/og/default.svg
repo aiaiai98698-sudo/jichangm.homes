@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="机场盟 — 中文机场推荐与多品牌网络服务研究门户">
+  <rect width="1200" height="630" fill="#F9FAFC"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200" stroke="#DCE2EB" stroke-width="1"/>
+  <path d="M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630" stroke="#DCE2EB" stroke-width="1"/>
+  <rect x="72" y="72" width="1056" height="486" rx="4" fill="#FFFFFF" stroke="#DCE2EB" stroke-width="2"/>
+  <rect x="72" y="72" width="1056" height="8" fill="#314D86"/>
+  <rect x="128" y="136" width="52" height="52" rx="4" fill="#EDF1F8" stroke="#D5DFEF"/>
+  <rect x="136" y="144" width="14" height="14" rx="2" fill="#314D86"/>
+  <rect x="158" y="144" width="14" height="14" rx="2" fill="#263550"/>
+  <rect x="136" y="166" width="14" height="14" rx="2" fill="#263B64"/>
+  <rect x="158" y="166" width="14" height="14" rx="2" fill="#D48754"/>
+  <text x="198" y="172" fill="#263550" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="30" font-weight="700">机场盟</text>
+  <text x="310" y="171" fill="#52617B" font-family="ui-monospace,monospace" font-size="18">jichangm.homes</text>
+  <text x="128" y="256" fill="#263550" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="46" font-weight="700">汇聚网络知识，连接更多选择。</text>
+  <text x="128" y="314" fill="#52617B" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="24">机场推荐 · 品牌关系图谱 · 跨品牌权益矩阵 · 套餐组合预算</text>
+  <rect x="128" y="384" width="210" height="84" rx="3" fill="#EDF1F8" stroke="#D5DFEF"/>
+  <text x="148" y="420" fill="#314D86" font-family="'PingFang SC',sans-serif" font-size="22" font-weight="700">34 品牌档案</text>
+  <text x="148" y="448" fill="#52617B" font-family="'PingFang SC',sans-serif" font-size="16">含 231 条价格原录</text>
+  <rect x="358" y="384" width="210" height="84" rx="3" fill="#EDF1F8" stroke="#D5DFEF"/>
+  <text x="378" y="420" fill="#314D86" font-family="'PingFang SC',sans-serif" font-size="22" font-weight="700">实体关系图谱</text>
+  <text x="378" y="448" fill="#52617B" font-family="'PingFang SC',sans-serif" font-size="16">有源可追溯知识网络</text>
+  <rect x="588" y="384" width="210" height="84" rx="3" fill="#EDF1F8" stroke="#D5DFEF"/>
+  <text x="608" y="420" fill="#314D86" font-family="'PingFang SC',sans-serif" font-size="22" font-weight="700">28 代理客户端</text>
+  <text x="608" y="448" fill="#52617B" font-family="'PingFang SC',sans-serif" font-size="16">6 平台内核与格式边界</text>
+  <rect x="818" y="384" width="250" height="84" rx="3" fill="#263B64"/>
+  <text x="838" y="420" fill="#FFFFFF" font-family="'PingFang SC',sans-serif" font-size="22" font-weight="700">24 份实测/解锁证据</text>
+  <text x="838" y="448" fill="#D5DFEF" font-family="'PingFang SC',sans-serif" font-size="16">AI工具 / 短剧 / 免费资源</text>
+</svg>

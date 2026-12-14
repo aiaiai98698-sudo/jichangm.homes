@@ -1,0 +1,56 @@
+{
+  "projectCode": "jichangm-homes",
+  "siteUrl": "https://jichangm.homes",
+  "domain": "jichangm.homes",
+  "brandNameZh": "机场盟",
+  "brandNameEn": "",
+  "slogan": "汇聚网络知识，连接更多选择。",
+  "subtitle": "机场推荐、品牌关系、套餐权益与网络技术研究。",
+  "positioning": "中文机场推荐与多品牌网络服务研究门户",
+  "visualTheme": "Mosaic Network · 网络矩阵编辑风",
+  "language": "zh-CN",
+  "defaultIndexable": true,
+  "indexableEnvRule": "process.env.INDEXABLE !== 'false'",
+  "primaryFlagshipBrand": {
+    "id": "brand-guangsuyun",
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "coupon": "AMM",
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y"
+  },
+  "commercialOrderSlugs": [
+    "guangsuyun",
+    "twilight",
+    "flycat",
+    "breezenet",
+    "dalaoyun",
+    "xingdaomeng",
+    "jilianyun",
+    "speedworld",
+    "invisible",
+    "u1s1",
+    "weitu",
+    "guangnianti",
+    "kuaili",
+    "ermaoyun",
+    "roxi"
+  ],
+  "contact": {
+    "telegram": "@XXFF555333",
+    "telegramUrl": "https://t.me/XXFF555333"
+  },
+  "watermark": "机场盟 · jichangm.homes",
+  "buildOutputDir": "docs/.vitepress/dist",
+  "deployment": {
+    "primary": "Apache",
+    "secondary": "Cloudflare Pages"
+  },
+  "assets": {
+    "logo": "/brand/logo.svg",
+    "logoDark": "/brand/logo-dark.svg",
+    "mark": "/brand/mark.svg",
+    "favicon": "/brand/favicon.svg",
+    "logoMobile": "/brand/logo-mobile.svg",
+    "ogDefault": "/og/default.svg"
+  }
+}

@@ -1,0 +1,29 @@
+:root {
+  --mosaic-bg: #F9FAFC;
+  --mosaic-surface: #FFFFFF;
+  --mosaic-primary: #314D86;
+  --mosaic-ink: #263550;
+  --mosaic-flagship: #263B64;
+  --mosaic-amber: #D48754;
+  --mosaic-fog: #EDF1F8;
+  --mosaic-slate: #D5DFEF;
+  --mosaic-muted: #52617B;
+  --mosaic-border: #DCE2EB;
+  --mosaic-report-bg: #101827;
+
+  --mosaic-radius-sm: 2px;
+  --mosaic-radius-md: 4px;
+  --mosaic-font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --mosaic-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --vp-c-brand-1: #314D86;
+  --vp-c-brand-2: #263B64;
+  --vp-c-brand-3: #263550;
+  --vp-c-bg: #F9FAFC;
+  --vp-c-bg-soft: #EDF1F8;
+  --vp-c-text-1: #263550;
+  --vp-c-text-2: #52617B;
+  --vp-c-border: #DCE2EB;
+  --vp-font-family-base: var(--mosaic-font-sans);
+  --vp-font-family-mono: var(--mosaic-font-mono);
+}

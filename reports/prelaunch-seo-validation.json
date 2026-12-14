@@ -1,0 +1,856 @@
+{
+  "checkedAt": "2026-12-14",
+  "gates": {
+    "gateA_contentIntegrity": "PASS",
+    "gateB_technicalSeoAndSchema": "PASS",
+    "gateC_linksMediaAndResponsive": "PASS",
+    "gateD_localHostingAndBotSimulation": "PASS"
+  },
+  "noteOnBotSimulation": "本地预览模拟 UA 探针仅反映本地 HTTP 静态响应一致性，不代表正式生产环境、CDN/WAF 或官方搜索爬虫真实抓取。",
+  "pagesChecked": 87,
+  "uaProbesCount": 45,
+  "uaProbesSample": [
+    {
+      "profile": "StandardBrowser",
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/recommend/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/brands/guangsuyun/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/robots.txt",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/plain",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/sitemap.xml",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/xml",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/rss.xml",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/xml",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/og/default.png",
+      "status": 200,
+      "expected": 200,
+      "contentType": "image/png",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/pagefind/pagefind.js",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/javascript",
+      "passed": true
+    },
+    {
+      "profile": "StandardBrowser",
+      "path": "/prelaunch-404-probe/",
+      "status": 404,
+      "expected": 404,
+      "contentType": "",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/recommend/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/brands/guangsuyun/",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/html;charset=utf-8",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/robots.txt",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/plain",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/sitemap.xml",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/xml",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/rss.xml",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/xml",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/og/default.png",
+      "status": 200,
+      "expected": 200,
+      "contentType": "image/png",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/pagefind/pagefind.js",
+      "status": 200,
+      "expected": 200,
+      "contentType": "text/javascript",
+      "passed": true
+    },
+    {
+      "profile": "Googlebot",
+      "path": "/prelaunch-404-probe/",
+      "status": 404,
+      "expected": 404,
+      "contentType": "",
+      "passed": true
+    }
+  ],
+  "pages": [
+    {
+      "route": "/404.html",
+      "canonical": null,
+      "robotsMeta": "noindex, nofollow",
+      "inSitemap": false,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/about/",
+      "canonical": "https://jichangm.homes/about/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/",
+      "canonical": "https://jichangm.homes/ai/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/cost/",
+      "canonical": "https://jichangm.homes/ai/short-drama/cost/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/",
+      "canonical": "https://jichangm.homes/ai/short-drama/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/rights/",
+      "canonical": "https://jichangm.homes/ai/short-drama/rights/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/workflow/",
+      "canonical": "https://jichangm.homes/ai/short-drama/workflow/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/benchmark/",
+      "canonical": "https://jichangm.homes/benchmark/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/breezenet/",
+      "canonical": "https://jichangm.homes/brands/breezenet/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/civetnet/",
+      "canonical": "https://jichangm.homes/brands/civetnet/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/dalaoyun/",
+      "canonical": "https://jichangm.homes/brands/dalaoyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/edgenova/",
+      "canonical": "https://jichangm.homes/brands/edgenova/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/ermaoyun/",
+      "canonical": "https://jichangm.homes/brands/ermaoyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/firefly/",
+      "canonical": "https://jichangm.homes/brands/firefly/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/flashleap/",
+      "canonical": "https://jichangm.homes/brands/flashleap/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/flycat/",
+      "canonical": "https://jichangm.homes/brands/flycat/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/globalcloud/",
+      "canonical": "https://jichangm.homes/brands/globalcloud/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/guangnianti/",
+      "canonical": "https://jichangm.homes/brands/guangnianti/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/guangsuyun/",
+      "canonical": "https://jichangm.homes/brands/guangsuyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/huanqiuti/",
+      "canonical": "https://jichangm.homes/brands/huanqiuti/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/",
+      "canonical": "https://jichangm.homes/brands/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/invisible/",
+      "canonical": "https://jichangm.homes/brands/invisible/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/jilianyun/",
+      "canonical": "https://jichangm.homes/brands/jilianyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/kexinyun/",
+      "canonical": "https://jichangm.homes/brands/kexinyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/kuaili/",
+      "canonical": "https://jichangm.homes/brands/kuaili/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/lingdongcloud/",
+      "canonical": "https://jichangm.homes/brands/lingdongcloud/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/liulianyun/",
+      "canonical": "https://jichangm.homes/brands/liulianyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/roxi/",
+      "canonical": "https://jichangm.homes/brands/roxi/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/shandianshu/",
+      "canonical": "https://jichangm.homes/brands/shandianshu/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/shenxing/",
+      "canonical": "https://jichangm.homes/brands/shenxing/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/sogoyun/",
+      "canonical": "https://jichangm.homes/brands/sogoyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/speedworld/",
+      "canonical": "https://jichangm.homes/brands/speedworld/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/tiziyun/",
+      "canonical": "https://jichangm.homes/brands/tiziyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/twilight/",
+      "canonical": "https://jichangm.homes/brands/twilight/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/u1s1/",
+      "canonical": "https://jichangm.homes/brands/u1s1/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/wavenet/",
+      "canonical": "https://jichangm.homes/brands/wavenet/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/weitu/",
+      "canonical": "https://jichangm.homes/brands/weitu/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/worryfree/",
+      "canonical": "https://jichangm.homes/brands/worryfree/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/xiaoming-cloud/",
+      "canonical": "https://jichangm.homes/brands/xiaoming-cloud/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/xingdaomeng/",
+      "canonical": "https://jichangm.homes/brands/xingdaomeng/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yifanyun/",
+      "canonical": "https://jichangm.homes/brands/yifanyun/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yunjiexian/",
+      "canonical": "https://jichangm.homes/brands/yunjiexian/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yuzoucloud/",
+      "canonical": "https://jichangm.homes/brands/yuzoucloud/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/changelog/",
+      "canonical": "https://jichangm.homes/changelog/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/android/",
+      "canonical": "https://jichangm.homes/clients/android/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/",
+      "canonical": "https://jichangm.homes/clients/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/ios/",
+      "canonical": "https://jichangm.homes/clients/ios/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/linux/",
+      "canonical": "https://jichangm.homes/clients/linux/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/macos/",
+      "canonical": "https://jichangm.homes/clients/macos/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/openwrt/",
+      "canonical": "https://jichangm.homes/clients/openwrt/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/windows/",
+      "canonical": "https://jichangm.homes/clients/windows/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/compare/",
+      "canonical": "https://jichangm.homes/compare/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/contact/",
+      "canonical": "https://jichangm.homes/contact/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/corrections/",
+      "canonical": "https://jichangm.homes/corrections/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/diagnostics/",
+      "canonical": "https://jichangm.homes/diagnostics/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/disclaimer/",
+      "canonical": "https://jichangm.homes/disclaimer/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/disclosure/",
+      "canonical": "https://jichangm.homes/disclosure/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/editorial-policy/",
+      "canonical": "https://jichangm.homes/editorial-policy/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/evidence/",
+      "canonical": "https://jichangm.homes/evidence/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/graph/",
+      "canonical": "https://jichangm.homes/graph/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/guides/",
+      "canonical": "https://jichangm.homes/guides/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/",
+      "canonical": "https://jichangm.homes/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/intel/",
+      "canonical": "https://jichangm.homes/intel/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/matrix/clients/",
+      "canonical": "https://jichangm.homes/matrix/clients/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/matrix/devices/",
+      "canonical": "https://jichangm.homes/matrix/devices/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/matrix/",
+      "canonical": "https://jichangm.homes/matrix/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/matrix/plans/",
+      "canonical": "https://jichangm.homes/matrix/plans/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/matrix/routes/",
+      "canonical": "https://jichangm.homes/matrix/routes/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/methodology/",
+      "canonical": "https://jichangm.homes/methodology/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/iepl-vs-iplc/",
+      "canonical": "https://jichangm.homes/network/iepl-vs-iplc/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/",
+      "canonical": "https://jichangm.homes/network/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/native-vs-dedicated-ip/",
+      "canonical": "https://jichangm.homes/network/native-vs-dedicated-ip/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/protocols/",
+      "canonical": "https://jichangm.homes/network/protocols/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/offers/",
+      "canonical": "https://jichangm.homes/offers/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/portfolio/annual-budget/",
+      "canonical": "https://jichangm.homes/portfolio/annual-budget/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/portfolio/",
+      "canonical": "https://jichangm.homes/portfolio/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/portfolio/one-time/",
+      "canonical": "https://jichangm.homes/portfolio/one-time/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/pricing/history/",
+      "canonical": "https://jichangm.homes/pricing/history/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/pricing/",
+      "canonical": "https://jichangm.homes/pricing/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/privacy/",
+      "canonical": "https://jichangm.homes/privacy/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ranking/",
+      "canonical": "https://jichangm.homes/ranking/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/recommend/",
+      "canonical": "https://jichangm.homes/recommend/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/resources/",
+      "canonical": "https://jichangm.homes/resources/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/scenarios/",
+      "canonical": "https://jichangm.homes/scenarios/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/search/",
+      "canonical": null,
+      "robotsMeta": "noindex, nofollow",
+      "inSitemap": false,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/sitemap/",
+      "canonical": "https://jichangm.homes/sitemap/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/terms/",
+      "canonical": "https://jichangm.homes/terms/",
+      "robotsMeta": "index, follow",
+      "inSitemap": true,
+      "ogImageOk": true,
+      "status": "PASS"
+    }
+  ]
+}

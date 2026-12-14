@@ -1,0 +1,131 @@
+{
+  "testedAt": "2026-12-14",
+  "viewports": [
+    {
+      "width": 320,
+      "routesChecked": 10,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 375,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 390,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 430,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 768,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 820,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 1024,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 1280,
+      "routesChecked": 10,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 1440,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    },
+    {
+      "width": 1920,
+      "routesChecked": 5,
+      "overflowFailures": [],
+      "brokenImages": [],
+      "consoleErrors": []
+    }
+  ],
+  "interactions": {
+    "mGraph": {
+      "focusedTitle": "一阶实体邻域图谱：Clash Verge Rev",
+      "passed": true
+    },
+    "mMatrix": {
+      "diffRowsCount": 10,
+      "passed": true
+    },
+    "mPortfolio": {
+      "summaryPresent": true,
+      "passed": true
+    },
+    "shortDramaCost": {
+      "text": "预计实际生成总时长2100 秒视频生成计费小计CNY 1260项目总预算（估算）CNY 2030单集平均成本（估算）CNY 203 / 集",
+      "passed": true
+    },
+    "pagefindSearch": {
+      "hitsForGuangsuyun": 30,
+      "passed": true
+    },
+    "evidenceLightbox": {
+      "totalCards": 24,
+      "filteredGsy20260819": 5,
+      "lightboxOpened": true,
+      "passed": true
+    }
+  },
+  "errors": [],
+  "labWebVitals": {
+    "/": {
+      "ttfbMs": 1,
+      "lcpMs": 236,
+      "cls": 0
+    },
+    "/recommend/": {
+      "ttfbMs": 1,
+      "lcpMs": 280,
+      "cls": 0
+    },
+    "/brands/guangsuyun/": {
+      "ttfbMs": 1,
+      "lcpMs": 240,
+      "cls": 0
+    },
+    "/evidence/": {
+      "ttfbMs": 1,
+      "lcpMs": 276,
+      "cls": 0
+    },
+    "/graph/": {
+      "ttfbMs": 1,
+      "lcpMs": 272,
+      "cls": 0
+    }
+  }
+}

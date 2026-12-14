@@ -1,0 +1,1968 @@
+[
+  {
+    "entityId": "core-mihomo",
+    "type": "Core",
+    "name": "Mihomo (Clash.Meta)",
+    "summary": "主流代理内核，支持多协议与 YAML 分流规则。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "core-xray",
+    "type": "Core",
+    "name": "Xray-core",
+    "summary": "支持 VLESS / VMess / Trojan 等协议的常用代理内核。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "core-singbox",
+    "type": "Core",
+    "name": "sing-box",
+    "summary": "通用多平台代理平台内核，支持 JSON 配置及多种现代协议。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-vless",
+    "type": "Protocol",
+    "name": "VLESS",
+    "summary": "轻量无状态传输协议，常与 TLS/Reality 配合使用。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-trojan",
+    "type": "Protocol",
+    "name": "Trojan",
+    "summary": "基于 TLS 伪装特征的常见代理传输协议。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-ss",
+    "type": "Protocol",
+    "name": "Shadowsocks",
+    "summary": "经典加密代理协议家族，多机场测速与通用订阅常见。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-anytls",
+    "type": "Protocol",
+    "name": "AnyTLS",
+    "summary": "光速云 2026-08-19 实测截图中电信节点出现的传输类型。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-vmess",
+    "type": "Protocol",
+    "name": "VMess",
+    "summary": "V2Ray 生态传统加密传输协议。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "proto-hy2",
+    "type": "Protocol",
+    "name": "Hysteria 2",
+    "summary": "基于 QUIC 的高速传输协议。",
+    "canonicalUrl": "/network/protocols/"
+  },
+  {
+    "entityId": "route-iepl",
+    "type": "Route",
+    "name": "IEPL 专线",
+    "summary": "国际以太网专线传输资料口径，不代表各品牌共用同一物理电路。",
+    "canonicalUrl": "/network/iepl-vs-iplc/"
+  },
+  {
+    "entityId": "route-iplc",
+    "type": "Route",
+    "name": "IPLC 专线",
+    "summary": "国际私网专线传输资料口径，需按品牌与具体套餐核验。",
+    "canonicalUrl": "/network/iepl-vs-iplc/"
+  },
+  {
+    "entityId": "route-bgp",
+    "type": "Route",
+    "name": "BGP 多线调度",
+    "summary": "多运营商边界网关调度中转资料口径。",
+    "canonicalUrl": "/network/iepl-vs-iplc/"
+  },
+  {
+    "entityId": "route-transit",
+    "type": "Route",
+    "name": "中转线路",
+    "summary": "通过国内入口转发至境外落地节点的传输形态。",
+    "canonicalUrl": "/network/iepl-vs-iplc/"
+  },
+  {
+    "entityId": "plat-windows",
+    "type": "Platform",
+    "name": "Windows",
+    "summary": "桌面端代理软件主流平台。",
+    "canonicalUrl": "/clients/windows/"
+  },
+  {
+    "entityId": "plat-macos",
+    "type": "Platform",
+    "name": "macOS",
+    "summary": "Apple 桌面平台（区分 Apple Silicon 与 Intel）。",
+    "canonicalUrl": "/clients/macos/"
+  },
+  {
+    "entityId": "plat-android",
+    "type": "Platform",
+    "name": "Android",
+    "summary": "移动安卓平台（区分 APK 架构与 VPN 权限）。",
+    "canonicalUrl": "/clients/android/"
+  },
+  {
+    "entityId": "plat-ios",
+    "type": "Platform",
+    "name": "iOS/iPadOS",
+    "summary": "苹果移动设备（受 App Store 地区商店与付费授权制约）。",
+    "canonicalUrl": "/clients/ios/"
+  },
+  {
+    "entityId": "plat-linux",
+    "type": "Platform",
+    "name": "Linux",
+    "summary": "桌面/服务器/网关环境。",
+    "canonicalUrl": "/clients/linux/"
+  },
+  {
+    "entityId": "plat-openwrt",
+    "type": "Platform",
+    "name": "OpenWrt",
+    "summary": "路由器及软路由网关系统环境。",
+    "canonicalUrl": "/clients/openwrt/"
+  },
+  {
+    "entityId": "fmt-clash-yaml",
+    "type": "Format",
+    "name": "Clash YAML 订阅",
+    "summary": "Mihomo / Clash 系客户端常用配置文件格式。",
+    "canonicalUrl": "/clients/"
+  },
+  {
+    "entityId": "fmt-singbox-json",
+    "type": "Format",
+    "name": "sing-box JSON",
+    "summary": "sing-box 内核家族配置文件格式。",
+    "canonicalUrl": "/clients/"
+  },
+  {
+    "entityId": "fmt-uri",
+    "type": "Format",
+    "name": "通用节点 URI",
+    "summary": "v2rayN / Shadowrocket 等常见单节点链接格式。",
+    "canonicalUrl": "/clients/"
+  },
+  {
+    "entityId": "brand-guangsuyun",
+    "type": "Brand",
+    "name": "光速云",
+    "summary": "第一主推｜七档套餐、IEPL/IPLC与Clash订阅",
+    "canonicalUrl": "/brands/guangsuyun/",
+    "tier": "flagship"
+  },
+  {
+    "entityId": "plan-guangsuyun-jisuban",
+    "type": "Plan",
+    "name": "光速云·极速版",
+    "summary": "月付｜25元｜168GB（每月重置）",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-liuguangban",
+    "type": "Plan",
+    "name": "光速云·流光版",
+    "summary": "月付｜34元｜268GB（每月重置）",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-liangziban",
+    "type": "Plan",
+    "name": "光速云·量子版",
+    "summary": "月付｜68元｜568GB（每月重置）",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-wujieban",
+    "type": "Plan",
+    "name": "光速云·无界版",
+    "summary": "月付｜138元｜900GB（每月重置）",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-dingzhitaocan",
+    "type": "Plan",
+    "name": "光速云·定制套餐",
+    "summary": "月付｜680元｜500GB（每月重置）",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-qingliangban",
+    "type": "Plan",
+    "name": "光速云·轻量版",
+    "summary": "年付｜99元｜69GB（每月重置（年付实付 99 元））",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "plan-guangsuyun-snooker-147",
+    "type": "Plan",
+    "name": "光速云·致敬斯诺克147永久套餐",
+    "summary": "一次性付费｜147元｜247GB（一次性总量（原文：不过期））",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "entityId": "ev-guangsuyun-2026-08-11",
+    "type": "Evidence",
+    "name": "光速云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 14:32:56（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-guangsuyun-speed-unlock-telecom-2026-08-19",
+    "type": "Evidence",
+    "name": "光速云 2026-08-19 实测截图",
+    "summary": "用户提供截图（2026-08-19，长沙电信@2Gbps 6线程）：记录 62/62 节点 Shadowsocks 速度及部分流媒体/AI 检测结果，仅代表该次环境快照。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-guangsuyun-speed-unlock-cmcc-2026-08-19",
+    "type": "Evidence",
+    "name": "光速云 2026-08-19 实测截图",
+    "summary": "用户提供截图（2026-08-19，广西移动@2Gbps 6线程）：记录 62/62 节点测速与解锁状态，部分欧洲节点速率较低，仅反映当次测量。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-guangsuyun-speed-unlock-unicom-2026-08-19",
+    "type": "Evidence",
+    "name": "光速云 2026-08-19 实测截图",
+    "summary": "用户提供截图（2026-08-19，河北联通@2Gbps 6线程）：记录 62/62 节点测速与解锁情况，不同运营商节点延迟与速率存在差异。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-guangsuyun-streaming-vless-2026-08-19",
+    "type": "Evidence",
+    "name": "光速云 2026-08-19 实测截图",
+    "summary": "用户提供截图（2026-08-19，珠海联通 9Gbps 单线程）：记录 70/70 节点 VLESS/AnyTLS 多平台解锁与局部失败项，仅反映当次测试。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-guangsuyun-speed-vless-2026-08-19",
+    "type": "Evidence",
+    "name": "光速云 2026-08-19 实测截图",
+    "summary": "用户提供截图（2026-08-19，珠海联通 9Gbps 单线程）：展示 VLESS 节点速度分布与 UDP 类型，保留美国02低速记录，不代表长期表现。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-twilight",
+    "type": "Brand",
+    "name": "暮光加速",
+    "summary": "重点商业推荐｜九档套餐、BGP调度与不限时流量",
+    "canonicalUrl": "/brands/twilight/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-twilight-raw-1",
+    "type": "Plan",
+    "name": "暮光加速·【暮光·基础版】",
+    "summary": "月付｜20元｜120GB（每月）",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "entityId": "plan-twilight-raw-2",
+    "type": "Plan",
+    "name": "暮光加速·【暮光·标准版】",
+    "summary": "月付｜40元｜240GB（每月）",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "entityId": "brand-flycat",
+    "type": "Brand",
+    "name": "飞猫云",
+    "summary": "重点商业推荐｜专属客户端、84元学生版与新手使用",
+    "canonicalUrl": "/brands/flycat/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-flycat-raw-1",
+    "type": "Plan",
+    "name": "飞猫云·飞猫·星耀版",
+    "summary": "月付｜25元｜150GB（每月）",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "entityId": "plan-flycat-raw-2",
+    "type": "Plan",
+    "name": "飞猫云·飞猫·星环版",
+    "summary": "月付｜45元｜300GB（每月）",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "entityId": "ev-flycat-2026-08-11",
+    "type": "Evidence",
+    "name": "飞猫云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 08:52:30（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-breezenet",
+    "type": "Brand",
+    "name": "微风网络",
+    "summary": "重点商业推荐｜详细价格表、清风年付与VLESS",
+    "canonicalUrl": "/brands/breezenet/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-breezenet-raw-1",
+    "type": "Plan",
+    "name": "微风网络·乘风 (Riding)",
+    "summary": "月付｜27元｜200GB（每月）",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "entityId": "plan-breezenet-raw-2",
+    "type": "Plan",
+    "name": "微风网络·破风 (Breaking)",
+    "summary": "月付｜57元｜500GB（每月）",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "entityId": "ev-unlisted-weifeng-speed-2026-07-19",
+    "type": "Evidence",
+    "name": "微风网络 2026-07-19 实测截图",
+    "summary": "用户提供实测截图 / 待补充批次复核（测试时间：2026-07-19 18:38:20 CST）：50/50 节点 VLESS 测速，保留台湾02（0.00B）及日本05（8.00KB）异常样本。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-dalaoyun",
+    "type": "Brand",
+    "name": "大佬云",
+    "summary": "重点商业推荐｜低预算60GB年付与实际支付核查",
+    "canonicalUrl": "/brands/dalaoyun/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "brand-xingdaomeng",
+    "type": "Brand",
+    "name": "星岛梦",
+    "summary": "重点商业推荐｜九档产品、1倍流量与多设备",
+    "canonicalUrl": "/brands/xingdaomeng/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-xingdaomeng-raw-1",
+    "type": "Plan",
+    "name": "星岛梦·星岛梦·超量150G",
+    "summary": "月付｜25元｜150GB（每月）",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "entityId": "plan-xingdaomeng-raw-2",
+    "type": "Plan",
+    "name": "星岛梦·星岛梦·进阶300G",
+    "summary": "月付｜50元｜300GB（每月）",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "entityId": "ev-xingdaomeng-2026-08-11",
+    "type": "Evidence",
+    "name": "星岛梦 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 01:48:13（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-jilianyun",
+    "type": "Brand",
+    "name": "极连云",
+    "summary": "重点商业推荐｜18元100GB与光年梯同价位比较",
+    "canonicalUrl": "/brands/jilianyun/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "ev-jilianyun-2026-08-11",
+    "type": "Evidence",
+    "name": "极连云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 22:46:50（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-speedworld",
+    "type": "Brand",
+    "name": "速界",
+    "summary": "重点商业推荐｜25元150GB、VLESS与AI应用条件",
+    "canonicalUrl": "/brands/speedworld/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "ev-speedworld-2026-08-11",
+    "type": "Evidence",
+    "name": "速界 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 15:39:36（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-invisible",
+    "type": "Brand",
+    "name": "隐形人",
+    "summary": "重点商业推荐｜专属客户端、24元144GB与IPLC",
+    "canonicalUrl": "/brands/invisible/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-invisible-raw-1",
+    "type": "Plan",
+    "name": "隐形人·隐形人 白银纪元",
+    "summary": "月付｜24元｜144GB（每月）",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "entityId": "plan-invisible-raw-2",
+    "type": "Plan",
+    "name": "隐形人·隐形人 黄金序列",
+    "summary": "月付｜48元｜360GB（每月）",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "entityId": "brand-u1s1",
+    "type": "Brand",
+    "name": "U1S1",
+    "summary": "重点商业推荐｜IPLC、20元120GB与1500GB大流量",
+    "canonicalUrl": "/brands/u1s1/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-u1s1-raw-1",
+    "type": "Plan",
+    "name": "U1S1·u1s1·普通人真够了包",
+    "summary": "月付｜20元｜120GB（每月）",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "entityId": "plan-u1s1-raw-2",
+    "type": "Plan",
+    "name": "U1S1·u1s1·你以为用不到包",
+    "summary": "月付｜40元｜300GB（每月）",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "entityId": "ev-u1s1-2026-08-11",
+    "type": "Evidence",
+    "name": "U1S1 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 22:33:29（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-weitu",
+    "type": "Brand",
+    "name": "唯兔云",
+    "summary": "重点商业推荐｜19.9元常规档、限量年付及Trojan",
+    "canonicalUrl": "/brands/weitu/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-weitu-raw-1",
+    "type": "Plan",
+    "name": "唯兔云·唯兔云·节假日限时开启（14.9元）",
+    "summary": "月付｜14.9元｜100GB（每月）",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "entityId": "plan-weitu-raw-2",
+    "type": "Plan",
+    "name": "唯兔云·唯兔云·普通版",
+    "summary": "月付｜19.9元｜150GB（每月）",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "entityId": "ev-weitu-2026-08-11",
+    "type": "Evidence",
+    "name": "唯兔云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 13:55:08（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-guangnianti",
+    "type": "Brand",
+    "name": "光年梯",
+    "summary": "重点商业推荐｜18元110GB、IEPL与VLESS",
+    "canonicalUrl": "/brands/guangnianti/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "ev-guangnianti-2026-08-11",
+    "type": "Evidence",
+    "name": "光年梯 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 14:38:04（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-kuaili",
+    "type": "Brand",
+    "name": "快狸",
+    "summary": "重点商业推荐｜15元起、五档月付与第三方订阅限制",
+    "canonicalUrl": "/brands/kuaili/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-kuaili-raw-1",
+    "type": "Plan",
+    "name": "快狸·月付50GB档",
+    "summary": "月付｜15元｜50GB（每月）",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "entityId": "plan-kuaili-raw-2",
+    "type": "Plan",
+    "name": "快狸·月付100GB档",
+    "summary": "月付｜22元｜100GB（每月）",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "entityId": "ev-kuaili-2026-08-11",
+    "type": "Evidence",
+    "name": "快狸 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 19:52:22（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-ermaoyun",
+    "type": "Brand",
+    "name": "二猫云",
+    "summary": "重点商业推荐｜20元130GB、89元年付与定制客户端",
+    "canonicalUrl": "/brands/ermaoyun/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-ermaoyun-raw-1",
+    "type": "Plan",
+    "name": "二猫云·二猫云·白猫套餐",
+    "summary": "月付｜20元｜130GB（每月）",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "entityId": "plan-ermaoyun-raw-2",
+    "type": "Plan",
+    "name": "二猫云·二猫云·橘猫畅玩版",
+    "summary": "月付｜40元｜230GB（每月）",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "entityId": "ev-ermaoyun-2026-08-11",
+    "type": "Evidence",
+    "name": "二猫云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 10:45:27（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-roxi",
+    "type": "Brand",
+    "name": "Roxi",
+    "summary": "重点商业推荐｜VIP/SVIP、免费套餐与设备权益",
+    "canonicalUrl": "/brands/roxi/",
+    "tier": "commercial"
+  },
+  {
+    "entityId": "plan-roxi-raw-1",
+    "type": "Plan",
+    "name": "Roxi·VIP 月付",
+    "summary": "月付｜18.75元｜300GB（待核实）",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "entityId": "plan-roxi-raw-2",
+    "type": "Plan",
+    "name": "Roxi·VIP 季付",
+    "summary": "季付｜51元｜300GB（待核实）",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "entityId": "brand-xiaoming-cloud",
+    "type": "Brand",
+    "name": "小明 Cloud",
+    "summary": "普通收录｜5元600GB与365天总流量",
+    "canonicalUrl": "/brands/xiaoming-cloud/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-xiaoming-cloud-raw-1",
+    "type": "Plan",
+    "name": "小明 Cloud·月付-600G",
+    "summary": "月付｜5元｜600GB（每月）",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "entityId": "plan-xiaoming-cloud-raw-2",
+    "type": "Plan",
+    "name": "小明 Cloud·月付-1500G",
+    "summary": "月付｜7.9元｜1500GB（每月）",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "entityId": "brand-worryfree",
+    "type": "Brand",
+    "name": "无忧链接",
+    "summary": "普通收录｜79元MINI、19元月付与专属客户端",
+    "canonicalUrl": "/brands/worryfree/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-worryfree-raw-1",
+    "type": "Plan",
+    "name": "无忧链接·舒心链接",
+    "summary": "月付｜19元｜100GB（每月）",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "entityId": "plan-worryfree-raw-2",
+    "type": "Plan",
+    "name": "无忧链接·省心链接",
+    "summary": "月付｜33元｜200GB（每月）",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "entityId": "ev-unlisted-wuyoulianjie-speed-2026-07-18",
+    "type": "Evidence",
+    "name": "无忧链接 2026-07-18 实测截图",
+    "summary": "用户提供实测截图 / 待补充批次复核（测试时间：2026-07-18 21:40:48 CST）：50/50 节点 VLESS 测速，含新加坡SIN-02（17.59KB）低速样本。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "ev-unlisted-wuyoulianjie-unlock-2026-07-18",
+    "type": "Evidence",
+    "name": "无忧链接 2026-07-18 实测截图",
+    "summary": "用户提供实测截图 / 待补充批次复核（测试时间：2026-07-18 21:47:23 CST）：50/50 节点御三家流媒体检测，香港HKG-01 显示 YouTube 送中(CN)。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-firefly",
+    "type": "Brand",
+    "name": "Firefly",
+    "summary": "普通收录｜96元年付、Lite系列与历史多周期产品",
+    "canonicalUrl": "/brands/firefly/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-firefly-raw-1",
+    "type": "Plan",
+    "name": "Firefly·Firefly Lite",
+    "summary": "月付｜25元｜150GB（每月）",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "entityId": "plan-firefly-raw-2",
+    "type": "Plan",
+    "name": "Firefly·Firefly Plus",
+    "summary": "月付｜45元｜300GB（每月）",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "entityId": "brand-yuzoucloud",
+    "type": "Brand",
+    "name": "宇宙云",
+    "summary": "历史档案收录｜历史96元年付、节点资料与信息核查",
+    "canonicalUrl": "/brands/yuzoucloud/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "ev-yuzoucloud-2026-08-11",
+    "type": "Evidence",
+    "name": "宇宙云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 21:04:24（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-civetnet",
+    "type": "Brand",
+    "name": "灵猫网络",
+    "summary": "普通收录｜85元年付、Small/Big与专属客户端",
+    "canonicalUrl": "/brands/civetnet/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-civetnet-raw-1",
+    "type": "Plan",
+    "name": "灵猫网络·灵猫·月付Small",
+    "summary": "月付｜25元｜150GB（每月）",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "entityId": "plan-civetnet-raw-2",
+    "type": "Plan",
+    "name": "灵猫网络·灵猫·月付Big",
+    "summary": "月付｜45元｜300GB（每月）",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "entityId": "ev-civetnet-2026-08-11",
+    "type": "Evidence",
+    "name": "灵猫网络 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 18:45:40（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-yifanyun",
+    "type": "Brand",
+    "name": "一翻云",
+    "summary": "普通收录｜三种协议、20元150GB与多档流量",
+    "canonicalUrl": "/brands/yifanyun/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-yifanyun-raw-1",
+    "type": "Plan",
+    "name": "一翻云·轻享版",
+    "summary": "月付｜20元｜150GB（每月）",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "entityId": "plan-yifanyun-raw-2",
+    "type": "Plan",
+    "name": "一翻云·舒享版",
+    "summary": "月付｜35元｜350GB（每月）",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "entityId": "ev-yifanyun-2026-08-11",
+    "type": "Evidence",
+    "name": "一翻云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 00:21:30（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-sogoyun",
+    "type": "Brand",
+    "name": "SOGO云",
+    "summary": "普通收录｜98元年付、九档产品与专属客户端",
+    "canonicalUrl": "/brands/sogoyun/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-sogoyun-raw-1",
+    "type": "Plan",
+    "name": "SOGO云·基础版",
+    "summary": "月付｜25元｜150GB（每月）",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "entityId": "plan-sogoyun-raw-2",
+    "type": "Plan",
+    "name": "SOGO云·优选版",
+    "summary": "月付｜45元｜350GB（每月）",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "entityId": "ev-sogoyun-2026-08-11",
+    "type": "Evidence",
+    "name": "SOGO云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 18:57:59（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-kexinyun",
+    "type": "Brand",
+    "name": "可信云",
+    "summary": "普通收录｜25元150GB、第三方客户端与中性证据",
+    "canonicalUrl": "/brands/kexinyun/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "ev-kexinyun-2026-08-11",
+    "type": "Evidence",
+    "name": "可信云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 15:32:35（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-flashleap",
+    "type": "Brand",
+    "name": "闪跃",
+    "summary": "普通收录｜24元150GB、96元年付与活动规则",
+    "canonicalUrl": "/brands/flashleap/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-flashleap-raw-1",
+    "type": "Plan",
+    "name": "闪跃·闪动 (Flicker)",
+    "summary": "月付｜24元｜150GB（每月）",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "entityId": "plan-flashleap-raw-2",
+    "type": "Plan",
+    "name": "闪跃·飞跃 (Leap)",
+    "summary": "月付｜44元｜300GB（每月）",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "entityId": "brand-globalcloud",
+    "type": "Brand",
+    "name": "全球云",
+    "summary": "普通收录｜Trojan/Shadowsocks、99元年付与多周期",
+    "canonicalUrl": "/brands/globalcloud/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-globalcloud-raw-1",
+    "type": "Plan",
+    "name": "全球云·BGP 智能优化·入门方案",
+    "summary": "月付｜20元｜120GB（每月）",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "entityId": "plan-globalcloud-raw-2",
+    "type": "Plan",
+    "name": "全球云·BGP 智能优化·进阶方案",
+    "summary": "月付｜40元｜300GB（每月）",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "entityId": "ev-globalcloud-2026-08-11",
+    "type": "Evidence",
+    "name": "全球云 2026-08-11 实测截图",
+    "summary": "测试时间：2026-08-11 15:50:43（CST）。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。",
+    "canonicalUrl": "/evidence/"
+  },
+  {
+    "entityId": "brand-shandianshu",
+    "type": "Brand",
+    "name": "闪电鼠",
+    "summary": "普通收录｜60GB年付折算与季付优惠核对",
+    "canonicalUrl": "/brands/shandianshu/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-yunjiexian",
+    "type": "Brand",
+    "name": "云界线",
+    "summary": "普通收录｜低价60GB年付与双入口资料",
+    "canonicalUrl": "/brands/yunjiexian/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-liulianyun",
+    "type": "Brand",
+    "name": "榴莲云",
+    "summary": "普通收录｜低预算年付、协议未知与兼容条件",
+    "canonicalUrl": "/brands/liulianyun/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-shenxing",
+    "type": "Brand",
+    "name": "神行加速",
+    "summary": "普通收录｜14元年付折算、120GB与新客优惠",
+    "canonicalUrl": "/brands/shenxing/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-huanqiuti",
+    "type": "Brand",
+    "name": "环球梯",
+    "summary": "普通收录｜60GB低预算年付与原始入口核对",
+    "canonicalUrl": "/brands/huanqiuti/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-tiziyun",
+    "type": "Brand",
+    "name": "梯子云",
+    "summary": "普通收录｜自研客户端与通用订阅双支持、60GB年付",
+    "canonicalUrl": "/brands/tiziyun/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "brand-lingdongcloud",
+    "type": "Brand",
+    "name": "灵动云",
+    "summary": "历史档案收录｜2026年8月历史多周期、流量包与测试摘要",
+    "canonicalUrl": "/brands/lingdongcloud/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-lingdongcloud-raw-1",
+    "type": "Plan",
+    "name": "灵动云·灵动·拂风",
+    "summary": "月付｜20元｜100GB（每月）",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "entityId": "plan-lingdongcloud-raw-2",
+    "type": "Plan",
+    "name": "灵动云·灵动·驭浪",
+    "summary": "月付｜50元｜300GB（每月）",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "entityId": "brand-wavenet",
+    "type": "Brand",
+    "name": "浪网",
+    "summary": "历史档案收录｜历史商业2000G、多周期价格及缺失流量",
+    "canonicalUrl": "/brands/wavenet/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-wavenet-raw-1",
+    "type": "Plan",
+    "name": "浪网·浪网 高端",
+    "summary": "月付｜120元｜800GB（每月）",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "entityId": "plan-wavenet-raw-2",
+    "type": "Plan",
+    "name": "浪网·浪网 商业",
+    "summary": "月付｜200元｜2000GB（每月）",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "entityId": "brand-edgenova",
+    "type": "Brand",
+    "name": "边缘节点",
+    "summary": "历史档案收录｜历史极界套餐、限时月付与年付资料",
+    "canonicalUrl": "/brands/edgenova/",
+    "tier": "directory"
+  },
+  {
+    "entityId": "plan-edgenova-raw-1",
+    "type": "Plan",
+    "name": "边缘节点·限时月付",
+    "summary": "月付｜15元｜72GB（每月）",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "entityId": "plan-edgenova-raw-2",
+    "type": "Plan",
+    "name": "边缘节点·极界·标准",
+    "summary": "月付｜25元｜120GB（每月）",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "entityId": "client-clash-verge-rev",
+    "type": "Client",
+    "name": "Clash Verge Rev",
+    "summary": "Clash Verge Rev是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究Mihomo、Clash YAML、系统代理与TUN，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "canonicalUrl": "/clients/clash-verge-rev/"
+  },
+  {
+    "entityId": "client-v2rayn",
+    "type": "Client",
+    "name": "v2rayN",
+    "summary": "v2rayN是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多核心、节点管理与配置格式，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "canonicalUrl": "/clients/v2rayn/"
+  },
+  {
+    "entityId": "client-flclash",
+    "type": "Client",
+    "name": "FlClash",
+    "summary": "FlClash是面向Windows、Android、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台规则管理与Clash配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "canonicalUrl": "/clients/flclash/"
+  },
+  {
+    "entityId": "client-clash-nyanpasu",
+    "type": "Client",
+    "name": "Clash Nyanpasu",
+    "summary": "Clash Nyanpasu是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究桌面配置增强、内核与迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "canonicalUrl": "/clients/clash-nyanpasu/"
+  },
+  {
+    "entityId": "client-hiddify",
+    "type": "Client",
+    "name": "Hiddify",
+    "summary": "Hiddify是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台多协议及配置导入，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "canonicalUrl": "/clients/hiddify/"
+  },
+  {
+    "entityId": "client-karing",
+    "type": "Client",
+    "name": "Karing",
+    "summary": "Karing是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多订阅、路由规则与sing-box生态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "canonicalUrl": "/clients/karing/"
+  },
+  {
+    "entityId": "client-clash-mi",
+    "type": "Client",
+    "name": "Clash Mi",
+    "summary": "Clash Mi是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台Mihomo与YAML配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "canonicalUrl": "/clients/clash-mi/"
+  },
+  {
+    "entityId": "client-clash-party",
+    "type": "Client",
+    "name": "Clash Party",
+    "summary": "Clash Party是面向Windows（原资料）；macOS、Linux安装包需按发行版核对的网络配置与连接管理软件档案。本文重点研究项目更名、配置迁移及覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "canonicalUrl": "/clients/clash-party/"
+  },
+  {
+    "entityId": "client-v2rayng",
+    "type": "Client",
+    "name": "v2rayNG",
+    "summary": "v2rayNG是面向Android的网络配置与连接管理软件档案。本文重点研究Android节点管理、Xray与v2fly，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "canonicalUrl": "/clients/v2rayng/"
+  },
+  {
+    "entityId": "client-clash-meta-for-android",
+    "type": "Client",
+    "name": "Clash Meta for Android",
+    "summary": "Clash Meta for Android是面向Android的网络配置与连接管理软件档案。本文重点研究Android规则配置、VPN权限及订阅，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "canonicalUrl": "/clients/clash-meta-for-android/"
+  },
+  {
+    "entityId": "client-nekobox-android",
+    "type": "Client",
+    "name": "NekoBox for Android",
+    "summary": "NekoBox for Android是面向Android的网络配置与连接管理软件档案。本文重点研究历史客户端、维护归档及迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "canonicalUrl": "/clients/nekobox-android/"
+  },
+  {
+    "entityId": "client-sing-box-android",
+    "type": "Client",
+    "name": "sing-box for Android",
+    "summary": "sing-box for Android是面向Android的网络配置与连接管理软件档案。本文重点研究官方图形客户端与原生配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "canonicalUrl": "/clients/sing-box-android/"
+  },
+  {
+    "entityId": "client-shadowrocket",
+    "type": "Client",
+    "name": "Shadowrocket",
+    "summary": "Shadowrocket是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究Apple设备规则代理、订阅及购买条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "canonicalUrl": "/clients/shadowrocket/"
+  },
+  {
+    "entityId": "client-stash",
+    "type": "Client",
+    "name": "Stash",
+    "summary": "Stash是面向iOS/iPadOS（原资料）；Apple TV等以商店为准的网络配置与连接管理软件档案。本文重点研究Clash风格规则、策略组与覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "canonicalUrl": "/clients/stash/"
+  },
+  {
+    "entityId": "client-quantumult-x",
+    "type": "Client",
+    "name": "Quantumult X",
+    "summary": "Quantumult X是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究规则、请求重写、脚本与DNS，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "canonicalUrl": "/clients/quantumult-x/"
+  },
+  {
+    "entityId": "client-surge-ios",
+    "type": "Client",
+    "name": "Surge 5",
+    "summary": "Surge 5是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究移动端网络诊断、规则与授权，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "canonicalUrl": "/clients/surge-ios/"
+  },
+  {
+    "entityId": "client-sing-box-ios",
+    "type": "Client",
+    "name": "sing-box for iOS",
+    "summary": "sing-box for iOS是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究Apple官方客户端、配置及分发状态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "canonicalUrl": "/clients/sing-box-ios/"
+  },
+  {
+    "entityId": "client-streisand",
+    "type": "Client",
+    "name": "Streisand",
+    "summary": "Streisand是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究多协议节点及Apple端版本条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "canonicalUrl": "/clients/streisand/"
+  },
+  {
+    "entityId": "client-potatso",
+    "type": "Client",
+    "name": "Potatso",
+    "summary": "Potatso是面向iOS/iPadOS（原资料）的网络配置与连接管理软件档案。本文重点研究协议兼容、产品变化及软件付费，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "canonicalUrl": "/clients/potatso/"
+  },
+  {
+    "entityId": "client-oneclick",
+    "type": "Client",
+    "name": "OneClick",
+    "summary": "OneClick是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究轻量客户端与软件身份辨别，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "canonicalUrl": "/clients/oneclick/"
+  },
+  {
+    "entityId": "client-surge-mac",
+    "type": "Client",
+    "name": "Surge Mac",
+    "summary": "Surge Mac是面向macOS的网络配置与连接管理软件档案。本文重点研究桌面网络调试、授权及版本迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "canonicalUrl": "/clients/surge-mac/"
+  },
+  {
+    "entityId": "client-sing-box-macos",
+    "type": "Client",
+    "name": "sing-box for macOS",
+    "summary": "sing-box for macOS是面向macOS的网络配置与连接管理软件档案。本文重点研究Apple原生配置与独立安装包，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "canonicalUrl": "/clients/sing-box-macos/"
+  },
+  {
+    "entityId": "client-v2raya",
+    "type": "Client",
+    "name": "v2rayA",
+    "summary": "v2rayA是面向Linux、部分路由与网关（原资料）；项目亦列Windows、macOS的网络配置与连接管理软件档案。本文重点研究Web管理、Linux主机及透明代理，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "canonicalUrl": "/clients/v2raya/"
+  },
+  {
+    "entityId": "client-sing-box-desktop",
+    "type": "Client",
+    "name": "sing-box for Desktop",
+    "summary": "sing-box for Desktop是面向Linux（原资料）；官方目录另列Windows的网络配置与连接管理软件档案。本文重点研究官方桌面客户端与核心程序区分，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "canonicalUrl": "/clients/sing-box-desktop/"
+  },
+  {
+    "entityId": "client-openclash",
+    "type": "Client",
+    "name": "OpenClash",
+    "summary": "OpenClash是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究路由器规则代理与依赖核查，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "canonicalUrl": "/clients/openclash/"
+  },
+  {
+    "entityId": "client-passwall2",
+    "type": "Client",
+    "name": "PassWall2",
+    "summary": "PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "canonicalUrl": "/clients/passwall2/"
+  },
+  {
+    "entityId": "client-nikki",
+    "type": "Client",
+    "name": "Nikki",
+    "summary": "Nikki是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究Mihomo透明代理与固件前置条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "canonicalUrl": "/clients/nikki/"
+  },
+  {
+    "entityId": "client-homeproxy",
+    "type": "Client",
+    "name": "HomeProxy",
+    "summary": "HomeProxy是面向OpenWrt/ImmortalWrt环境（具体固件需核实）的网络配置与连接管理软件档案。本文重点研究sing-box路由代理、固件与架构，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "canonicalUrl": "/clients/homeproxy/"
+  },
+  {
+    "entityId": "ai-chatgpt",
+    "type": "AITool",
+    "name": "ChatGPT",
+    "summary": "对话助手｜提供方：OpenAI",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-claude",
+    "type": "AITool",
+    "name": "Claude",
+    "summary": "对话助手｜提供方：Anthropic",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-gemini",
+    "type": "AITool",
+    "name": "Gemini",
+    "summary": "对话助手｜提供方：Google",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-grok",
+    "type": "AITool",
+    "name": "Grok",
+    "summary": "对话助手｜提供方：xAI（品牌与主体变化待核验）",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-deepseek",
+    "type": "AITool",
+    "name": "DeepSeek",
+    "summary": "对话助手｜提供方：深度求索",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-kimi",
+    "type": "AITool",
+    "name": "Kimi",
+    "summary": "对话助手｜提供方：月之暗面",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-qwen",
+    "type": "AITool",
+    "name": "千问（Qwen）",
+    "summary": "对话助手｜提供方：阿里巴巴",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-doubao",
+    "type": "AITool",
+    "name": "豆包",
+    "summary": "对话助手｜提供方：字节跳动",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-yuanbao",
+    "type": "AITool",
+    "name": "腾讯元宝",
+    "summary": "对话助手｜提供方：腾讯",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-microsoft-copilot",
+    "type": "AITool",
+    "name": "Microsoft Copilot",
+    "summary": "办公翻译｜提供方：Microsoft",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-codex",
+    "type": "AITool",
+    "name": "OpenAI Codex",
+    "summary": "编程开发｜提供方：OpenAI",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-antigravity",
+    "type": "AITool",
+    "name": "Google Antigravity",
+    "summary": "编程开发｜提供方：Google",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-claude-code",
+    "type": "AITool",
+    "name": "Claude Code",
+    "summary": "编程开发｜提供方：Anthropic",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-cursor",
+    "type": "AITool",
+    "name": "Cursor",
+    "summary": "编程开发｜提供方：Cursor / Anysphere（主体待核验）",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-github-copilot",
+    "type": "AITool",
+    "name": "GitHub Copilot",
+    "summary": "编程开发｜提供方：GitHub",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-devin-desktop",
+    "type": "AITool",
+    "name": "Devin Desktop（原Windsurf）",
+    "summary": "编程开发｜提供方：Cognition",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-google-ai-studio",
+    "type": "AITool",
+    "name": "Google AI Studio",
+    "summary": "编程开发｜提供方：Google",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-perplexity",
+    "type": "AITool",
+    "name": "Perplexity",
+    "summary": "搜索研究｜提供方：Perplexity",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-notebooklm",
+    "type": "AITool",
+    "name": "Gemini Notebook（原NotebookLM）",
+    "summary": "搜索研究｜提供方：Google",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-elicit",
+    "type": "AITool",
+    "name": "Elicit",
+    "summary": "搜索研究｜提供方：Elicit",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-consensus",
+    "type": "AITool",
+    "name": "Consensus",
+    "summary": "搜索研究｜提供方：Consensus",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-midjourney",
+    "type": "AITool",
+    "name": "Midjourney",
+    "summary": "图像设计｜提供方：Midjourney",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-chatgpt-image",
+    "type": "AITool",
+    "name": "ChatGPT Image",
+    "summary": "图像设计｜提供方：OpenAI",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-adobe-firefly",
+    "type": "AITool",
+    "name": "Adobe Firefly",
+    "summary": "图像设计｜提供方：Adobe",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-canva-ai",
+    "type": "AITool",
+    "name": "Canva AI",
+    "summary": "图像设计｜提供方：Canva",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-flux",
+    "type": "AITool",
+    "name": "FLUX",
+    "summary": "图像设计｜提供方：Black Forest Labs",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-ideogram",
+    "type": "AITool",
+    "name": "Ideogram",
+    "summary": "图像设计｜提供方：Ideogram",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-runway",
+    "type": "AITool",
+    "name": "Runway",
+    "summary": "视频制作｜提供方：Runway",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-google-flow",
+    "type": "AITool",
+    "name": "Google Flow",
+    "summary": "视频制作｜提供方：Google",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-kling-ai",
+    "type": "AITool",
+    "name": "可灵AI",
+    "summary": "视频制作｜提供方：快手",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-jimeng",
+    "type": "AITool",
+    "name": "即梦AI",
+    "summary": "视频制作｜提供方：字节跳动",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-sora",
+    "type": "AITool",
+    "name": "Sora（历史档案）",
+    "summary": "视频制作｜提供方：OpenAI",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-elevenlabs",
+    "type": "AITool",
+    "name": "ElevenLabs",
+    "summary": "语音音乐｜提供方：ElevenLabs",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-suno",
+    "type": "AITool",
+    "name": "Suno",
+    "summary": "语音音乐｜提供方：Suno",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-udio",
+    "type": "AITool",
+    "name": "Udio",
+    "summary": "语音音乐｜提供方：Udio",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-notion-ai",
+    "type": "AITool",
+    "name": "Notion AI",
+    "summary": "办公翻译｜提供方：Notion",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-gamma",
+    "type": "AITool",
+    "name": "Gamma",
+    "summary": "办公翻译｜提供方：Gamma",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-deepl",
+    "type": "AITool",
+    "name": "DeepL",
+    "summary": "办公翻译｜提供方：DeepL",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-grammarly",
+    "type": "AITool",
+    "name": "Grammarly",
+    "summary": "办公翻译｜提供方：Grammarly（品牌主体待核验）",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-ollama",
+    "type": "AITool",
+    "name": "Ollama",
+    "summary": "本地与自动化｜提供方：Ollama",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-lm-studio",
+    "type": "AITool",
+    "name": "LM Studio",
+    "summary": "本地与自动化｜提供方：LM Studio",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-hugging-face",
+    "type": "AITool",
+    "name": "Hugging Face",
+    "summary": "本地与自动化｜提供方：Hugging Face",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-openrouter",
+    "type": "AITool",
+    "name": "OpenRouter",
+    "summary": "本地与自动化｜提供方：OpenRouter",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-dify",
+    "type": "AITool",
+    "name": "Dify",
+    "summary": "本地与自动化｜提供方：Dify",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "ai-n8n",
+    "type": "AITool",
+    "name": "n8n",
+    "summary": "本地与自动化｜提供方：n8n",
+    "canonicalUrl": "/ai/"
+  },
+  {
+    "entityId": "sd-canva",
+    "type": "AITool",
+    "name": "Canva",
+    "summary": "AI短剧｜角色设计与分镜图像｜视觉设计与编辑平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-comfyui",
+    "type": "AITool",
+    "name": "ComfyUI",
+    "summary": "AI短剧｜角色设计与分镜图像｜节点式生成工作流工具",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-kling",
+    "type": "AITool",
+    "name": "可灵AI Kling",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-seedance",
+    "type": "AITool",
+    "name": "Seedance",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成模型系列",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-vidu",
+    "type": "AITool",
+    "name": "Vidu",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成平台及API",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-hailuo",
+    "type": "AITool",
+    "name": "海螺AI Hailuo",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-pixverse",
+    "type": "AITool",
+    "name": "PixVerse",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成及创作平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-wan",
+    "type": "AITool",
+    "name": "通义万相 Wan",
+    "summary": "AI短剧｜视频生成模型与创作平台｜视频生成模型及服务系列",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-google-flow",
+    "type": "AITool",
+    "name": "Google Flow / Veo",
+    "summary": "AI短剧｜视频生成模型与创作平台｜AI创作工作室；Veo为关联模型实体",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-luma",
+    "type": "AITool",
+    "name": "Luma Dream Machine",
+    "summary": "AI短剧｜视频生成模型与创作平台｜生成式创作平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-pika",
+    "type": "AITool",
+    "name": "Pika",
+    "summary": "AI短剧｜视频生成模型与创作平台｜多媒体生成平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-jimeng",
+    "type": "AITool",
+    "name": "即梦AI 短剧工作室",
+    "summary": "AI短剧｜一站式创作与短剧工作室｜一站式创作平台内的短剧工作室",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-ltx-studio",
+    "type": "AITool",
+    "name": "LTX Studio",
+    "summary": "AI短剧｜一站式创作与短剧工作室｜影视创作工作室",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-higgsfield",
+    "type": "AITool",
+    "name": "Higgsfield",
+    "summary": "AI短剧｜一站式创作与短剧工作室｜AI多媒体创作套件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-invideo",
+    "type": "AITool",
+    "name": "invideo AI",
+    "summary": "AI短剧｜一站式创作与短剧工作室｜AI视频创作与编辑平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-synthesia",
+    "type": "AITool",
+    "name": "Synthesia",
+    "summary": "AI短剧｜一站式创作与短剧工作室｜数字人视频平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-minimax-audio",
+    "type": "AITool",
+    "name": "MiniMax Audio",
+    "summary": "AI短剧｜配音、音乐与音频制作｜语音生成服务",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-audacity",
+    "type": "AITool",
+    "name": "Audacity",
+    "summary": "AI短剧｜配音、音乐与音频制作｜开源录音与音频编辑软件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-heygen",
+    "type": "AITool",
+    "name": "HeyGen",
+    "summary": "AI短剧｜配音、音乐与音频制作｜数字人与视频创作平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-adobe-podcast",
+    "type": "AITool",
+    "name": "Adobe Podcast",
+    "summary": "AI短剧｜配音、音乐与音频制作｜音频处理平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-jianying",
+    "type": "AITool",
+    "name": "剪映",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜视频生成与剪辑软件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-capcut",
+    "type": "AITool",
+    "name": "CapCut",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜视频剪辑及AI创作平台",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-premiere",
+    "type": "AITool",
+    "name": "Adobe Premiere",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜专业视频剪辑软件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-davinci-resolve",
+    "type": "AITool",
+    "name": "DaVinci Resolve",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜专业后期软件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-whisper",
+    "type": "AITool",
+    "name": "Whisper",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜语音识别模型及开源项目",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "sd-topaz-video",
+    "type": "AITool",
+    "name": "Topaz Video",
+    "summary": "AI短剧｜剪辑、字幕与画质交付｜视频画质增强软件",
+    "canonicalUrl": "/ai/short-drama/"
+  },
+  {
+    "entityId": "res-cloudflare-speed-test",
+    "type": "Resource",
+    "name": "Cloudflare Speed Test",
+    "summary": "免费网络资源与检测｜免费公共服务｜提供方：Cloudflare",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-fast-com",
+    "type": "Resource",
+    "name": "FAST.com",
+    "summary": "免费网络资源与检测｜免费公共服务｜提供方：Netflix",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-google-public-dns",
+    "type": "Resource",
+    "name": "Google Public DNS",
+    "summary": "免费网络资源与检测｜免费公共服务｜提供方：Google",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-ripestat",
+    "type": "Resource",
+    "name": "RIPEstat",
+    "summary": "免费网络资源与检测｜免费公共查询｜提供方：RIPE NCC",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-proton-vpn-free",
+    "type": "Resource",
+    "name": "Proton VPN Free",
+    "summary": "免费网络资源与检测｜免费基础套餐｜提供方：Proton",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-windscribe-free",
+    "type": "Resource",
+    "name": "Windscribe Free",
+    "summary": "免费网络资源与检测｜免费基础套餐｜提供方：Windscribe",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-google-search-console",
+    "type": "Resource",
+    "name": "Google Search Console",
+    "summary": "免费SEO与网站检测｜免费站长工具｜提供方：Google",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-bing-webmaster-tools",
+    "type": "Resource",
+    "name": "Bing Webmaster Tools",
+    "summary": "免费SEO与网站检测｜免费站长工具｜提供方：Microsoft",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-pagespeed-insights",
+    "type": "Resource",
+    "name": "PageSpeed Insights",
+    "summary": "免费SEO与网站检测｜免费检测工具｜提供方：Google",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-rich-results-test",
+    "type": "Resource",
+    "name": "Rich Results Test",
+    "summary": "免费SEO与网站检测｜免费检测工具｜提供方：Google",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-schema-validator",
+    "type": "Resource",
+    "name": "Schema Markup Validator",
+    "summary": "免费SEO与网站检测｜免费检测工具｜提供方：Schema.org",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-w3c-validator",
+    "type": "Resource",
+    "name": "W3C Markup Validator",
+    "summary": "免费SEO与网站检测｜免费检测工具｜提供方：W3C",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-github",
+    "type": "Resource",
+    "name": "GitHub",
+    "summary": "免费建站与开发资源｜免费基础功能｜提供方：GitHub",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-github-pages",
+    "type": "Resource",
+    "name": "GitHub Pages",
+    "summary": "免费建站与开发资源｜免费托管条件适用｜提供方：GitHub",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-cloudflare-pages",
+    "type": "Resource",
+    "name": "Cloudflare Pages",
+    "summary": "免费建站与开发资源｜免费额度｜提供方：Cloudflare",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-astro",
+    "type": "Resource",
+    "name": "Astro",
+    "summary": "免费建站与开发资源｜开源软件｜提供方：Astro项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-vitepress",
+    "type": "Resource",
+    "name": "VitePress",
+    "summary": "免费建站与开发资源｜开源软件｜提供方：VitePress项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-pagefind",
+    "type": "Resource",
+    "name": "Pagefind",
+    "summary": "免费建站与开发资源｜开源软件｜提供方：Pagefind项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-unsplash",
+    "type": "Resource",
+    "name": "Unsplash",
+    "summary": "免费设计素材与字体｜免费授权素材与付费内容并存｜提供方：Unsplash",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-pexels",
+    "type": "Resource",
+    "name": "Pexels",
+    "summary": "免费设计素材与字体｜免费授权素材｜提供方：Pexels",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-pixabay",
+    "type": "Resource",
+    "name": "Pixabay",
+    "summary": "免费设计素材与字体｜免费授权素材｜提供方：Pixabay",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-google-fonts",
+    "type": "Resource",
+    "name": "Google Fonts",
+    "summary": "免费设计素材与字体｜开放字体资源｜提供方：Google Fonts",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-lucide",
+    "type": "Resource",
+    "name": "Lucide",
+    "summary": "免费设计素材与字体｜开源图标｜提供方：Lucide项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-undraw",
+    "type": "Resource",
+    "name": "unDraw",
+    "summary": "免费设计素材与字体｜免费授权插画｜提供方：unDraw",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-pdf24",
+    "type": "Resource",
+    "name": "PDF24 Tools",
+    "summary": "免费在线与办公工具｜免费在线工具｜提供方：PDF24",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-squoosh",
+    "type": "Resource",
+    "name": "Squoosh",
+    "summary": "免费在线与办公工具｜免费在线图像工具｜提供方：Squoosh项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-photopea",
+    "type": "Resource",
+    "name": "Photopea",
+    "summary": "免费在线与办公工具｜免费基础功能｜提供方：Photopea",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-drawio",
+    "type": "Resource",
+    "name": "diagrams.net / draw.io",
+    "summary": "免费在线与办公工具｜免费基础工具｜提供方：draw.io项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-excalidraw",
+    "type": "Resource",
+    "name": "Excalidraw",
+    "summary": "免费在线与办公工具｜开源组件及在线基础功能｜提供方：Excalidraw项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-libreoffice",
+    "type": "Resource",
+    "name": "LibreOffice",
+    "summary": "免费在线与办公工具｜开源办公软件｜提供方：The Document Foundation",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-7zip",
+    "type": "Resource",
+    "name": "7-Zip",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：7-Zip项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-vlc",
+    "type": "Resource",
+    "name": "VLC media player",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：VideoLAN",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-obs",
+    "type": "Resource",
+    "name": "OBS Studio",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：OBS Project",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-gimp",
+    "type": "Resource",
+    "name": "GIMP",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：GIMP项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-inkscape",
+    "type": "Resource",
+    "name": "Inkscape",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：Inkscape项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-audacity",
+    "type": "Resource",
+    "name": "Audacity",
+    "summary": "免费开源桌面软件｜免费开源软件｜提供方：Audacity项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-mdn",
+    "type": "Resource",
+    "name": "MDN Web Docs",
+    "summary": "免费学习、文档与电子书｜免费公共技术文档｜提供方：MDN / Mozilla",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-freecodecamp",
+    "type": "Resource",
+    "name": "freeCodeCamp",
+    "summary": "免费学习、文档与电子书｜免费学习资源｜提供方：freeCodeCamp",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-mit-ocw",
+    "type": "Resource",
+    "name": "MIT OpenCourseWare",
+    "summary": "免费学习、文档与电子书｜开放课程材料｜提供方：Massachusetts Institute of Technology",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-khan-academy",
+    "type": "Resource",
+    "name": "Khan Academy",
+    "summary": "免费学习、文档与电子书｜免费学习资源｜提供方：Khan Academy",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-openstax",
+    "type": "Resource",
+    "name": "OpenStax",
+    "summary": "免费学习、文档与电子书｜开放教材｜提供方：OpenStax / Rice University",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-project-gutenberg",
+    "type": "Resource",
+    "name": "Project Gutenberg",
+    "summary": "免费学习、文档与电子书｜公共领域及授权电子书｜提供方：Project Gutenberg",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-chatgpt-free",
+    "type": "Resource",
+    "name": "ChatGPT Free",
+    "summary": "免费AI资源｜免费基础计划｜提供方：OpenAI",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-claude-free",
+    "type": "Resource",
+    "name": "Claude Free",
+    "summary": "免费AI资源｜免费基础计划｜提供方：Anthropic",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-gemini-free",
+    "type": "Resource",
+    "name": "Gemini",
+    "summary": "免费AI资源｜免费基础入口候选｜提供方：Google",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-perplexity-free",
+    "type": "Resource",
+    "name": "Perplexity",
+    "summary": "免费AI资源｜免费基础入口候选｜提供方：Perplexity",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-ollama",
+    "type": "Resource",
+    "name": "Ollama",
+    "summary": "免费AI资源｜本地工具与可选云服务｜提供方：Ollama项目",
+    "canonicalUrl": "/resources/"
+  },
+  {
+    "entityId": "res-lm-studio",
+    "type": "Resource",
+    "name": "LM Studio",
+    "summary": "免费AI资源｜本地工具免费条件待核验｜提供方：LM Studio",
+    "canonicalUrl": "/resources/"
+  }
+]

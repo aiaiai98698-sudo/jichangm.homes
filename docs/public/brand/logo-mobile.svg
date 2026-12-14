@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="32" viewBox="0 0 112 32" fill="none" role="img" aria-label="机场盟">
+  <rect x="2" y="3" width="26" height="26" rx="3" fill="#EDF1F8" stroke="#D5DFEF" stroke-width="1"/>
+  <rect x="5.5" y="6.5" width="7" height="7" rx="1" fill="#314D86"/>
+  <rect x="16.5" y="6.5" width="7" height="7" rx="1" fill="#263550"/>
+  <rect x="5.5" y="17.5" width="7" height="7" rx="1" fill="#263B64"/>
+  <rect x="16.5" y="17.5" width="7" height="7" rx="1" fill="#D48754"/>
+  <circle cx="15" cy="16" r="2" fill="#FFFFFF" stroke="#314D86" stroke-width="1.2"/>
+  <text x="35" y="21" fill="#263550" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700">机场盟</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="36" viewBox="0 0 192 36" fill="none" role="img" aria-label="机场盟">
+  <rect x="2" y="3" width="30" height="30" rx="3" fill="#101827" stroke="#314D86" stroke-width="1"/>
+  <path d="M10 11L24 25M24 11L10 25" stroke="#D5DFEF" stroke-width="1.4" stroke-opacity="0.5"/>
+  <rect x="6" y="7" width="8.5" height="8.5" rx="1.5" fill="#FFFFFF"/>
+  <rect x="19.5" y="7" width="8.5" height="8.5" rx="1.5" fill="#D5DFEF"/>
+  <rect x="6" y="20.5" width="8.5" height="8.5" rx="1.5" fill="#314D86"/>
+  <rect x="19.5" y="20.5" width="8.5" height="8.5" rx="1.5" fill="#D48754"/>
+  <circle cx="17" cy="18" r="2.6" fill="#101827" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="41" y="22.5" fill="#FFFFFF" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" letter-spacing="0.06em">机场盟</text>
+  <text x="98" y="22" fill="#D5DFEF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="600">jichangm.homes</text>
+</svg>

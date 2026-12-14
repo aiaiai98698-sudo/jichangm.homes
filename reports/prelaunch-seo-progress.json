@@ -1,0 +1,32 @@
+{
+  "project": "机场盟",
+  "siteUrl": "https://jichangm.homes",
+  "domainSource": "PROJECT_IDENTITY.json & 用户明确授权",
+  "framework": "VitePress 1.6.4 + Vue 3 + TypeScript (SSG, cleanUrls: true)",
+  "stage": "awaiting-deployment",
+  "gates": {
+    "localPreviewPass": true,
+    "productionCandidatePass": true,
+    "onlineVerified": "BLOCKED",
+    "platformVerified": "NOT_RUN"
+  },
+  "counts": {
+    "htmlPages": 87,
+    "sitemapUrls": 85,
+    "handcraftedProtected": 55,
+    "evidenceImages": 24
+  },
+  "stableIssueIds": [
+    {
+      "issueId": "V2-001",
+      "status": "FIXED_AND_VERIFIED",
+      "summary": "54 个深层页面 BreadcrumbList JSON-LD 已中文化"
+    },
+    {
+      "issueId": "V2-002",
+      "status": "WARN",
+      "summary": "34 家外部品牌域名/优惠码 AMM & leon 与 4 张截图批次归属待上线前人工外网复核"
+    }
+  ],
+  "updatedAt": "2026-12-14"
+}
